@@ -74,7 +74,7 @@
     "href": "index.html#research-interests",
     "title": "Sara Kingsley",
     "section": "Research interests",
-    "text": "Research interests\n\nEvaluation of LLM systems: retrieval quality, LLM-as-judge reliability, human agreement\nInterpretability tooling for teaching — activation tracing and training diagnostics\nRed-teaming and safety testing of deployed language models\nSmall and quantized models for cost-effective, privacy-preserving deployment"
+    "text": "Research interests\n\nSafety, Security and Privacy Evaluations of deployed language models.\nInterpretability tooling for teaching and research — activation tracing and training diagnostics.\nSmall and quantized Open-source language models for cost-effective, privacy-preserving deployment."
   },
   {
     "objectID": "index.html#news",
