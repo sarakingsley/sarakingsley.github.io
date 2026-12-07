@@ -39,7 +39,7 @@ I teach and build **production AI systems** at Carnegie Mellon University's Hein
 My work sits at the intersection of applied machine learning engineering and public policy: how to make LLM systems measurable, safe, and useful for the organizations that depend on them.
 
 [Office]{.eyebrow}<br>
-Hamburg Hall  · Carnegie Mellon University · Pittsburgh, PA
+Carnegie Mellon University · Pittsburgh, PA
 
 :::
 
