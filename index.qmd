@@ -56,10 +56,9 @@ Hamburg Hall  · Carnegie Mellon University · Pittsburgh, PA
 
 ## Research interests
 
-- Evaluation of LLM systems: retrieval quality, LLM-as-judge reliability, human agreement
-- Interpretability tooling for teaching — activation tracing and training diagnostics
-- Red-teaming and safety testing of deployed language models
-- Small and quantized models for cost-effective, privacy-preserving deployment
+- Safety, Security and Privacy Evaluations of deployed language models.
+- Interpretability tooling for teaching and research — activation tracing and training diagnostics.
+- Small and quantized Open-source language models for cost-effective, privacy-preserving deployment. 
 
 ## News
 
