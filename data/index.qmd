@@ -1,0 +1,13 @@
+---
+title: "Data"
+subtitle: "Datasets released with papers and courses"
+listing:
+  id: data
+  contents: data.yml
+  template: ../_templates/data.ejs
+---
+
+Datasets are provided for research and teaching. Please cite the associated paper when you use them. Large files are hosted externally (e.g., Zenodo, Hugging Face, or KiltHub); small files can go in `assets/files/`.
+
+::: {#data}
+:::

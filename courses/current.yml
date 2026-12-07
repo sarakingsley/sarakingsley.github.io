@@ -1,0 +1,14 @@
+# One entry per course. `href` points at the course website (separate GitHub repo).
+- title: "Operationalizing AI"
+  code: "94-879"
+  term: "Spring 2027"
+  description: "Serving, evaluating, fine-tuning, and red-teaming LLM systems — from Colab notebook to deployed service."
+  tags: [LLMs, Evaluation, Deployment]
+  href: "https://YOUR-GITHUB-USERNAME.github.io/production-ai-engineering/"
+
+- title: "Generative AI Lab"
+  code: "94-844"
+  term: "Spring 2027"
+  description: "Tool calling, planning, memory, and multi-agent orchestration — and how to evaluate and secure agents that act."
+  tags: [Agents, Tool use, MCP, Safety]
+  href: "https://YOUR-GITHUB-USERNAME.github.io/llm-agent-systems/"

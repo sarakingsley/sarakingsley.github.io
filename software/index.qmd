@@ -1,0 +1,13 @@
+---
+title: "Software"
+subtitle: "Open tools for teaching and building LLM systems"
+listing:
+  id: software
+  contents: software.yml
+  template: ../_templates/software.ejs
+---
+
+Tools I build for my courses and research. Most are designed to run on modest hardware — a Colab GPU or a laptop — so students can see every layer of the stack.
+
+::: {#software}
+:::

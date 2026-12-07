@@ -1,0 +1,11 @@
+<%
+const esc = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+let h = '<div class="card-grid">';
+for (const item of items) {
+  h += `<a class="tile" href="${esc(item.href)}"><div class="eyebrow">${esc(item.code)} · ${esc(item.term)}</div><div class="tile-title">${esc(item.title)}</div><p>${esc(item.description)}</p>`;
+  if (item.tags) h += '<div>' + item.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("") + '</div>';
+  h += '<div class="tile-cta">Course website →</div></a>';
+}
+h += '</div>';
+%>
+<%= h %>

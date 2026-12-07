@@ -1,0 +1,7 @@
+# Applied to every post in this folder
+author: "Your Name"
+freeze: true
+toc: true
+toc-location: right
+citation: true
+appendix-style: plain

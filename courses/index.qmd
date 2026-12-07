@@ -1,0 +1,23 @@
+---
+title: "Courses"
+subtitle: "Graduate courses at Heinz College, Carnegie Mellon University"
+listing:
+  - id: current
+    contents: current.yml
+    template: ../_templates/courses.ejs
+  - id: past
+    contents: past.yml
+    template: ../_templates/courses.ejs
+---
+
+Each course has its own website with the syllabus, weekly schedule, assignments, and tutorials. Course logistics, grades, and submissions live on Canvas; discussion happens in each course's Chat space.
+
+## Current
+
+::: {#current}
+:::
+
+## Previous offerings
+
+::: {#past}
+:::

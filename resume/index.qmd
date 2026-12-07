@@ -1,0 +1,53 @@
+---
+title: "Résumé"
+subtitle: "Curriculum vitae"
+---
+
+<!--  <a class="pill primary" href="../assets/files/<INSERT>.pdf" download>↓ Download PDF</a> -->
+<a class="pill" href="../assets/files/cv.pdf">Open in new tab</a>
+
+::: {.cv-section}
+
+## Appointments
+
+<dl>
+<dt>2025 – now</dt><dd>**Faculty & Post-Doctoral Fellow**, Heinz College of Information Systems and Public Policy, Carnegie Mellon University</dd>
+<dt>2024 – 2025</dt><dd> **AI Security Specialist**, Software Engineering Institute, Carnegie Mellon University</dd>
+<dt>2019 – 2025</dt><dd> **PhD Student Researcher**, School of Computer Science, Carnegie Mellon University</dd>
+</dl>
+
+## Education
+
+<dl>
+<dt>2025</dt><dd>**Ph.D.**, Computer Science: Human-computer Interaction, School of Computer Science, Carnegie Mellon University</dd>
+<dt>2024</dt><dd>**M.S.**, Computer Science: Human-Computer Interaction, School of Computer Science, Carnegie Mellon University</dd>
+</dl>
+
+\
+
+<p>Before switching to AI systems design & evaluation during my PhD, I earned a **B.A.**, Social Thought and Political Economy, University of Massachusetts Amherst. During undergraduate studies, in addition to studying economics and sociology, I completed advanced coursework in Spanish, around 2.5 years of Arabic language studies, and one semester of German. At Georgetown University, I completed an intensive Persian-Farsi immersion program.</p>
+
+<p>Before my PhD, I completed PhD-level coursework in labor economics and econometrics.</p>
+
+
+
+## Teaching
+
+<dl>
+<dt>2026 – now</dt><dd>[Operationalizing AI](https://YOUR-GITHUB-USERNAME.github.io/production-ai-engineering/) (graduate)</dd>
+<dt>2026 – now</dt><dd>[Geenrative AI Lab](https://YOUR-GITHUB-USERNAME.github.io/llm-agent-systems/) (graduate)</dd>
+</dl>
+
+<!-- ## Selected honors
+
+<dl>
+<dt>20XX</dt><dd>Award name, Organization</dd>
+</dl> -->
+
+:::
+
+<!--  ## Full CV 
+
+<object class="cv-embed" data="../assets/files/<INSERT>.pdf" type="application/pdf">
+<p>Your browser can't display PDFs inline. <a href="../assets/files/<INSERT>.pdf">Download the CV</a>.</p>
+</object> -->

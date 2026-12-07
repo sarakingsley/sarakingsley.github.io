@@ -1,0 +1,62 @@
+# ─────────────────────────────────────────────────────────────
+#  Faculty website — edit the values marked EDIT, then push.
+# ─────────────────────────────────────────────────────────────
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/files/
+
+website:
+  title: "Sara Kingsley"                                   # EDIT
+  description: "Faculty, Heinz College of Information Systems and Public Policy, Carnegie Mellon University. Production AI engineering, AI evaluation and LLM agent systems."
+  site-url: "https://YOUR-GITHUB-USERNAME.github.io"   # EDIT
+  repo-url: "https://github.com/YOUR-GITHUB-USERNAME/YOUR-GITHUB-USERNAME.github.io"  # EDIT
+  favicon: assets/img/favicon.svg
+  image: assets/img/headshot.svg
+  open-graph: true
+  twitter-card: true
+  back-to-top-navigation: true
+  page-navigation: false
+  navbar:
+    left:
+      - text: Courses
+        href: courses/index.qmd
+      - text: Publications
+        href: publications/index.qmd
+      - text: Software
+        href: software/index.qmd
+   #   - text: Data
+     #   href: data/index.qmd
+     # - text: Blog
+      #  href: blog/index.qmd
+      - text: Résumé
+        href: resume/index.qmd
+    right:
+      - icon: github
+        href: https://github.com/YOUR-GITHUB-USERNAME      # EDIT
+        aria-label: GitHub
+      - icon: mortarboard
+        href: https://scholar.google.com/                  # EDIT: your Scholar profile
+        aria-label: Google Scholar
+      - icon: rss
+        href: blog/index.xml
+        aria-label: Blog RSS feed
+  page-footer:
+    left: "© 2026 Sara Kingsley · Heinz College, Carnegie Mellon University"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/styles/common.scss, assets/styles/light.scss]
+      dark: [cosmo, assets/styles/common.scss, assets/styles/dark.scss]
+    smooth-scroll: true
+    link-external-newwindow: true
+    email-obfuscation: javascript
+    title-block-banner: false
+    grid:
+      body-width: 920px
+
+execute:
+  freeze: auto

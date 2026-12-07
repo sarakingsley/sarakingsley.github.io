@@ -1,0 +1,25 @@
+# Fields: name, language, status, description, tags, links (github, docs, pypi, paper, demo, url)
+- name: "llmbox"
+  language: "Python"
+  status: "Teaching toolkit"
+  description: "A compact toolkit for working with LLMs in class: chat, generation, tool calling, and structured output modes, with training-metrics reporting and an optional activation tracer for looking inside the model."
+  tags: [PyTorch, Hydra, Interpretability]
+  links:
+    github: "https://github.com/sarakingsley/llmbox"
+    docs: "#"
+
+- name: "RedTeam AI"
+  language: "Python · FastAPI"
+  status: "Course platform"
+  description: "A self-hosted platform where students red-team language models through structured exercises. Access is limited to the CMU network."
+  tags: [Safety, Red-teaming, FastAPI]
+  links:
+    url: "https://redteamai.heinz.cmu.edu"
+
+#- name: "LLM Agent Belief-Action Automatic Assessment Framework"
+  #language: "Python"
+  #status: "Research code"
+  #description: "Research codebase from automatic assessment of LLM agent belief-intention-action workflows."
+  #tags: [Safety, Red-teaming, Agentic AI]
+  #links:
+    github: "https://github.com/cmu-aimsec-red-team"

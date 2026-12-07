@@ -1,0 +1,143 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap');
+
+// Typography
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif !default;
+$headings-font-family: "Source Serif 4", "Iowan Old Style", Georgia, serif !default;
+$font-family-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace !default;
+$headings-font-weight: 600 !default;
+$font-size-root: 17px !default;
+$line-height-base: 1.65 !default;
+$border-radius: .5rem !default;
+$enable-shadows: false !default;
+
+// Fallbacks (overridden in light.scss / dark.scss)
+$surface: #ffffff !default;
+$muted: #6b6f76 !default;
+$rule: #e6e2da !default;
+
+/*-- scss:rules --*/
+
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+h1, h2, h3, h4, .title, .quarto-title .title { font-family: $headings-font-family; letter-spacing: -0.012em; }
+h1.title, .quarto-title h1.title { font-size: 2.6rem; line-height: 1.15; }
+h2 { font-size: 1.55rem; margin-top: 2.6rem; border-bottom: 1px solid $rule; padding-bottom: .35rem; }
+h3 { font-size: 1.2rem; }
+.quarto-title .subtitle { font-family: $font-family-sans-serif; color: $muted; font-size: 1.05rem; font-weight: 400; }
+
+// Navbar
+.navbar { border-bottom: 1px solid $rule; box-shadow: none !important; }
+.navbar-brand .navbar-title { font-family: $headings-font-family; font-weight: 600; font-size: 1.28rem; letter-spacing: -0.01em; }
+.navbar .nav-link { font-size: .9rem; font-weight: 500; letter-spacing: .015em; }
+.navbar .nav-link.active { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .55em; }
+
+// Links in prose
+#quarto-document-content p a, #quarto-document-content li a:not(.tile):not(.pill) {
+  text-decoration: none;
+  border-bottom: 1px solid rgba($primary, .3);
+  transition: border-color .15s ease;
+  &:hover { border-bottom-color: $primary; }
+}
+
+// Reusable bits
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem; font-weight: 600; color: $muted; }
+.lede { font-size: 1.15rem; color: $muted; max-width: 46rem; }
+.text-muted, .muted { color: $muted !important; }
+
+.pill {
+  display: inline-flex; align-items: center; gap: .3rem;
+  font-size: .78rem; font-weight: 500; line-height: 1;
+  padding: .38rem .75rem; margin: 0 .35rem .35rem 0;
+  border: 1px solid $rule; border-radius: 999px;
+  color: $body-color; text-decoration: none; background: $surface;
+  transition: border-color .15s, color .15s;
+  &:hover { border-color: $primary; color: $primary; }
+  &.primary { background: $primary; border-color: $primary; color: #fff; &:hover { color: #fff; opacity: .9; } }
+}
+
+.tag {
+  display: inline-block; font-size: .72rem; padding: .12rem .55rem; margin: 0 .3rem .3rem 0;
+  border-radius: 999px; background: rgba($primary, .08); color: $primary;
+}
+
+// Card grid
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.25rem; margin: 1.5rem 0 2rem; }
+.tile {
+  display: flex; flex-direction: column;
+  background: $surface; border: 1px solid $rule; border-radius: .8rem;
+  padding: 1.35rem 1.5rem 1.2rem; color: inherit !important; text-decoration: none !important;
+  transition: border-color .18s ease, transform .18s ease, box-shadow .18s ease;
+  .tile-title { font-family: $headings-font-family; font-weight: 600; margin: .35rem 0 .55rem; font-size: 1.22rem; line-height: 1.3; }
+  p { color: $muted; font-size: .94rem; margin-bottom: .9rem; flex-grow: 1; }
+  .tile-cta { font-size: .84rem; font-weight: 600; color: $primary; margin-top: .4rem; }
+}
+a.tile:hover { border-color: rgba($primary, .55); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0, 0, 0, .06); }
+
+// Home / about
+.quarto-about-trestles {
+  .about-entity .about-link {
+    border: 1px solid $rule !important; border-radius: 999px !important; font-size: .82rem; padding: .35rem .8rem;
+    &:hover { border-color: $primary !important; color: $primary; }
+  }
+  .about-entity .about-image { border: 1px solid $rule; }
+}
+.news-list { list-style: none; padding-left: 0;
+  li { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; padding: .55rem 0; border-bottom: 1px dashed $rule; }
+  .when { color: $muted; font-size: .85rem; font-variant-numeric: tabular-nums; padding-top: .12rem; }
+}
+
+// Publications
+.pub-year { font-size: 1.15rem; color: $muted; border: 0; margin-top: 2.2rem; }
+.pub-list { list-style: none; padding-left: 0; margin: 0; }
+.pub { padding: 1rem 0 .9rem; border-bottom: 1px solid $rule;
+  .pub-title { font-family: $headings-font-family; font-size: 1.1rem; font-weight: 600; line-height: 1.35; }
+  .pub-authors { font-size: .93rem; margin-top: .25rem; }
+  .pub-venue { font-size: .9rem; color: $muted; margin: .15rem 0 .55rem; }
+  .pub-type { margin-left: .4rem; }
+}
+
+// Lists (data)
+.row-list { list-style: none; padding: 0; margin: 1.5rem 0; }
+.row-item { padding: 1.3rem 0; border-bottom: 1px solid $rule;
+  h3 { margin: .2rem 0 .35rem; font-size: 1.2rem; border: 0; }
+  p { color: $muted; margin-bottom: .6rem; }
+  .meta { font-size: .82rem; color: $muted; margin-bottom: .6rem; span + span::before { content: "·"; margin: 0 .5rem; } }
+}
+
+// Resume
+.cv-embed { width: 100%; height: 80vh; border: 1px solid $rule; border-radius: .6rem; background: $surface; margin-top: 1rem; }
+.cv-section { margin-bottom: 2.5rem; }
+.cv-section dl { display: grid; grid-template-columns: 7rem 1fr; gap: .4rem 1.25rem; margin: 0; }
+.cv-section dt { font-weight: 500; color: $muted; font-variant-numeric: tabular-nums; }
+.cv-section dd { margin: 0; }
+
+// Course sites
+.course-hero { padding: 1.5rem 0 1.75rem; margin-bottom: 1.5rem; border-bottom: 1px solid $rule;
+  h1 { font-size: 2.75rem; margin: .35rem 0 .5rem; border: 0; }
+}
+.meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1rem 1.5rem; margin: 1.5rem 0 1.25rem;
+  div { border-left: 2px solid rgba($primary, .35); padding-left: .8rem; }
+  .k { text-transform: uppercase; letter-spacing: .1em; font-size: .68rem; font-weight: 600; color: $muted; }
+  .v { font-size: .95rem; }
+}
+.schedule-table { font-size: .92rem;
+  th { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: $muted; font-weight: 600; }
+  td { vertical-align: top; padding-top: .8rem; padding-bottom: .8rem; }
+  td.wk { font-family: $headings-font-family; font-weight: 600; font-size: 1.1rem; width: 3.5rem; }
+  td.day { white-space: nowrap; color: $muted; width: 6rem; }
+  tr.break td { background: rgba($primary, .04); color: $muted; font-style: italic; }
+  .mat a { display: block; }
+}
+.due { display: inline-block; font-size: .75rem; font-weight: 600; padding: .15rem .55rem; border-radius: .35rem; background: rgba($primary, .1); color: $primary; white-space: nowrap; margin-bottom: .2rem; }
+
+// Footer
+.nav-footer { border-top: 1px solid $rule; font-size: .82rem; color: $muted; }
+
+// Listing tweaks
+.quarto-listing-default .listing-title { font-family: $headings-font-family; }
+.quarto-post .metadata { color: $muted; }
+
+// Listing tables (assignments, announcements)
+.quarto-listing-table td.listing-date { white-space: nowrap; }
+.quarto-listing-table a.listing-title { font-family: $headings-font-family; font-weight: 600; }

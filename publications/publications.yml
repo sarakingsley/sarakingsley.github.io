@@ -1,0 +1,35 @@
+# ─────────────────────────────────────────────────────────────
+#  Add one entry per publication. Example entries below — replace them.
+#  Fields: title, authors (wrap your name in **…**), venue, year,
+#          type (Journal | Conference | Workshop | Preprint | Report),
+#          note (optional), links (any of: pdf, doi, preprint, code, data,
+#          slides, video, bibtex, url).
+#  Put PDFs in assets/files/ and link as ../assets/files/<name>.pdf
+# ─────────────────────────────────────────────────────────────
+- title: "Example: Measuring Agreement Between LLM Judges and Human Raters in Retrieval-Augmented QA"
+  authors: "**Your Name**, A. Student†, B. Coauthor"
+  venue: "Proceedings of an Example Conference"
+  year: 2026
+  type: Conference
+  links:
+    pdf: "#"
+    preprint: "https://arxiv.org/"
+    code: "https://github.com/"
+
+- title: "Example: Teaching Production LLM Engineering with Small, Inspectable Models"
+  authors: "**Your Name**"
+  venue: "Example Workshop on AI Education"
+  year: 2026
+  type: Workshop
+  links:
+    pdf: "#"
+    slides: "#"
+
+- title: "Example: Red-Teaming Language Models in the Classroom"
+  authors: "**Your Name**, C. Coauthor"
+  venue: "Working paper"
+  year: 2025
+  type: Preprint
+  note: "Under review"
+  links:
+    preprint: "https://arxiv.org/"

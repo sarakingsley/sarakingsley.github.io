@@ -1,0 +1,22 @@
+# Fields: name, description, format, size, license, updated,
+#         links (download, codebook, doi, github, paper, url)
+# Example entries — replace with your datasets.
+- name: "Example: Hand-labeled RAG question set"
+  description: "Questions with retrieved passages, student hand labels on a Likert scale, and LLM-judge ratings for measuring human–LLM agreement."
+  format: "JSONL"
+  size: "2,400 rows"
+  license: "CC BY 4.0"
+  updated: "Updated Nov 2026"
+  links:
+    download: "#"
+    codebook: "#"
+
+- name: "Example: Synthetic case reports"
+  description: "Fully synthetic, structured JSON records for building and evaluating LLM decision-support tools without exposing real personal data."
+  format: "JSON"
+  size: "10,000 records"
+  license: "CC BY 4.0"
+  updated: "Updated Oct 2026"
+  links:
+    download: "#"
+    doi: "https://doi.org/"

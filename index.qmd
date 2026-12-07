@@ -1,0 +1,69 @@
+---
+title: "Sara Kingsley"
+subtitle: "Faculty & Researcher · Heinz College of Information Systems and Public Policy · Carnegie Mellon University"
+pagetitle: "Sara Kingsley · Carnegie Mellon University"
+image: assets/img/headshot.svg
+about:
+  id: hero
+  template: trestles
+  image-shape: round
+  image-width: 13em
+  links:
+    - icon: envelope
+      text: Email
+      href: "mailto:skingsle@andrew.cmu.edu"
+    - icon: fa-earth-oceania
+      text: Heinz
+      href: https://www.heinz.cmu.edu/faculty-research/profiles/kingsley-sara/ 
+    - icon: file-earmark-person
+      text: Résumé
+      href: resume/index.qmd
+    - icon: github
+      text: GitHub
+      href: https://github.com/sarakingsley
+    - icon: mortarboard
+      text: Scholar
+      href: https://scholar.google.com/citations?user=25t3lnkAAAAJ&hl=en
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/
+    - icon: huggingface
+      text: huggingface
+      href: https://www.linkedin.com/
+---
+
+::: {#hero}
+
+I teach and build **production AI systems** at Carnegie Mellon University's Heinz College. My graduate courses cover how large language models are served, evaluated, fine-tuned, red-teamed, and assembled into tool-using agents — with an emphasis on small, inspectable models and systems students can run end to end.
+
+My work sits at the intersection of applied machine learning engineering and public policy: how to make LLM systems measurable, safe, and useful for the organizations that depend on them.
+
+[Office]{.eyebrow}<br>
+Hamburg Hall  · Carnegie Mellon University · Pittsburgh, PA
+
+:::
+
+## Teaching
+
+```{=html}
+<div class="card-grid">
+<a class="tile" href="https://YOUR-GITHUB-USERNAME.github.io/production-ai-engineering/"><div class="eyebrow">95-879 · Spring 2027</div><div class="tile-title">Operationalizing AI</div><p>Serving, evaluating, fine-tuning, and red-teaming LLM systems — from Colab notebook to deployed service.</p><div class="tile-cta">Course website →</div></a>
+<a class="tile" href="https://YOUR-GITHUB-USERNAME.github.io/llm-agent-systems/"><div class="eyebrow">94-844 · Spring 2027</div><div class="tile-title">Generative AI Lab</div><p>Tool calling, planning, memory, and multi-agent orchestration — and how to evaluate and secure agents that act.</p><div class="tile-cta">Course website →</div></a>
+</div>
+```
+
+[All courses →](courses/index.qmd)
+
+## Research interests
+
+- Evaluation of LLM systems: retrieval quality, LLM-as-judge reliability, human agreement
+- Interpretability tooling for teaching — activation tracing and training diagnostics
+- Red-teaming and safety testing of deployed language models
+- Small and quantized models for cost-effective, privacy-preserving deployment
+
+## News
+
+<ul class="news-list">
+<li><span class="when">Nov 2026</span><span>New faculty website launched. Course sites for Spring 2027 are FORTHCOMING.</span></li>
+<li><span class="when">Fall 2026</span><span>RedTeam AI platform used by students in Heinz College courses.</span></li>
+</ul>

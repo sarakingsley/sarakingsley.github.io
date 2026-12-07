@@ -1,0 +1,13 @@
+---
+title: "Publications"
+subtitle: "Papers, preprints, and technical reports"
+listing:
+  id: pubs
+  contents: publications.yml
+  template: ../_templates/publications.ejs
+---
+
+For a complete and current list, see my [Google Scholar profile](https://scholar.google.com/). Student co-authors are marked with †.
+
+::: {#pubs}
+:::

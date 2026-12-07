@@ -1,0 +1,36 @@
+# Archive past semesters here. Keep old course sites live by tagging the repo
+# (e.g. a `fall-2026` branch published to its own path) and linking to it.
+- title: "AI Model Development"
+  code: "95-864"
+  term: "Fall 2026"
+  description: "Previous offering. Archive site forthcoming (expected winter 2027)."
+  tags: [Archive]
+  href: "https://YOUR-GITHUB-USERNAME.github.io/production-ai-engineering/"
+
+- title: "Applications of NLX and LLM"
+  code: "95-820"
+  term: "Fall 2026"
+  description: "Previous offering. Archive site forthcoming (expected winter 2027)."
+  tags: [Archive]
+  href: "https://YOUR-GITHUB-USERNAME.github.io/production-ai-engineering/"
+
+- title: "Operationalizing AI"
+  code: "94-879"
+  term: "Fall 2026"
+  description: "Previous offering. Archive site forthcoming (expected winter 2027)."
+  tags: [Archive]
+  href: "https://YOUR-GITHUB-USERNAME.github.io/production-ai-engineering/"
+
+- title: "Generative AI Lab"
+  code: "94-844"
+  term: "Fall 2026"
+  description: "Previous offering. Archive site forthcoming (expected winter 2027)."
+  tags: [Archive]
+  href: "https://YOUR-GITHUB-USERNAME.github.io/production-ai-engineering/"
+
+- title: "Generative AI Lab"
+  code: "94-844"
+  term: "Fall 2025"
+  description: "Previous offering. Archive site forthcoming (expected winter 2027)."
+  tags: [Archive]
+  href: "https://YOUR-GITHUB-USERNAME.github.io/production-ai-engineering/"
