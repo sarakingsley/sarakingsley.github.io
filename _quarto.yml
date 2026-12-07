@@ -22,8 +22,8 @@ website:
     left:
       - text: Courses
         href: courses/index.qmd
-      - text: Publications
-        href: publications/index.qmd
+      #- text: Publications
+      #  href: publications/index.qmd
       - text: Software
         href: software/index.qmd
    #   - text: Data
