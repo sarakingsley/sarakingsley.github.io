@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Sara Kingsley</title>
+<link>https://YOUR-GITHUB-USERNAME.github.io/blog/</link>
+<atom:link href="https://YOUR-GITHUB-USERNAME.github.io/blog/index.xml" rel="self" type="application/rss+xml"/>
+<description>Faculty, Heinz College of Information Systems and Public Policy, Carnegie Mellon University. Production AI engineering, AI evaluation and LLM agent systems.</description>
+<image>
+<url>https://YOUR-GITHUB-USERNAME.github.io/assets/img/headshot.svg</url>
+<title>Sara Kingsley</title>
+<link>https://YOUR-GITHUB-USERNAME.github.io/blog/</link>
+</image>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Sun, 22 Nov 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Welcome</title>
+  <dc:creator>Your Name</dc:creator>
+  <link>https://YOUR-GITHUB-USERNAME.github.io/blog/posts/2026-11-22-welcome/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>This site collects everything in one place: course websites for students, publications, the software and datasets I release, and occasional notes on teaching production AI engineering.</p>
+<section id="what-to-expect-here" class="level2">
+<h2 class="anchored" data-anchor-id="what-to-expect-here">What to expect here</h2>
+<p>Short write-ups on things that come up in class and in practice — evaluating retrieval systems, getting LLM judges to agree with people, running small models on modest hardware, and what students find when they red-team a model for the first time.</p>
+</section>
+<section id="writing-a-new-post" class="level2">
+<h2 class="anchored" data-anchor-id="writing-a-new-post">Writing a new post</h2>
+<p>Create a folder under <code>blog/posts/</code> named <code>YYYY-MM-DD-short-slug/</code> with an <code>index.qmd</code> inside. Copy the header from this post, change the title, description, date, and categories, and push. Posts can include executable Python or R code; results are frozen so the site builds fast on GitHub.</p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{name2026,
+  author = {Name, Your},
+  title = {Welcome},
+  date = {2026-11-22},
+  url = {https://YOUR-GITHUB-USERNAME.github.io/blog/posts/2026-11-22-welcome/},
+  langid = {en}
+}
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-name2026" class="csl-entry quarto-appendix-citeas">
+Name, Your. 2026. <span>“Welcome.”</span> November 22. <a href="https://YOUR-GITHUB-USERNAME.github.io/blog/posts/2026-11-22-welcome/">https://YOUR-GITHUB-USERNAME.github.io/blog/posts/2026-11-22-welcome/</a>.
+</div></div></section></div> ]]></description>
+  <category>news</category>
+  <category>teaching</category>
+  <guid>https://YOUR-GITHUB-USERNAME.github.io/blog/posts/2026-11-22-welcome/</guid>
+  <pubDate>Sun, 22 Nov 2026 05:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,24 @@
+[
+  {
+    "listing": "/data/index.html",
+    "items": []
+  },
+  {
+    "listing": "/blog/index.html",
+    "items": [
+      "/blog/posts/2026-11-22-welcome/index.html"
+    ]
+  },
+  {
+    "listing": "/software/index.html",
+    "items": []
+  },
+  {
+    "listing": "/publications/index.html",
+    "items": []
+  },
+  {
+    "listing": "/courses/index.html",
+    "items": []
+  }
+]

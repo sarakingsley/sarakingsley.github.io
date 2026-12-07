@@ -1,0 +1,128 @@
+[
+  {
+    "objectID": "data/index.html",
+    "href": "data/index.html",
+    "title": "Data",
+    "section": "",
+    "text": "Datasets are provided for research and teaching. Please cite the associated paper when you use them. Large files are hosted externally (e.g., Zenodo, Hugging Face, or KiltHub); small files can go in assets/files/.\n\n\n\n\nExample: Hand-labeled RAG question set\n\n\nJSONL2,400 rowsCC BY 4.0Updated Nov 2026\n\n\nQuestions with retrieved passages, student hand labels on a Likert scale, and LLM-judge ratings for measuring human–LLM agreement.\n\n\nDownloadCodebook\n\n\n\n\nExample: Synthetic case reports\n\n\nJSON10,000 recordsCC BY 4.0Updated Oct 2026\n\n\nFully synthetic, structured JSON records for building and evaluating LLM decision-support tools without exposing real personal data.\n\n\nDownloadDOI\n\n\n\nNo matching items\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Welcome\n\n\n\nnews\n\nteaching\n\n\n\n\nA new home for my courses, papers, software, and notes.\n\n\n\n\n\n\nNov 22, 2026\n\n1 min\n\n\n\n\nNo matching items\n Back to top"
+  },
+  {
+    "objectID": "software/index.html",
+    "href": "software/index.html",
+    "title": "Software",
+    "section": "",
+    "text": "Tools I build for my courses and research. Most are designed to run on modest hardware — a Colab GPU or a laptop — so students can see every layer of the stack.\n\n\n\n\nPython · Teaching toolkit\n\n\nllmbox\n\n\nA compact toolkit for working with LLMs in class: chat, generation, tool calling, and structured output modes, with training-metrics reporting and an optional activation tracer for looking inside the model.\n\n\nPyTorchHydraInterpretability\n\n\nGitHubDocs\n\n\n\n\nPython · FastAPI · Course platform\n\n\nRedTeam AI\n\n\nA self-hosted platform where students red-team language models through structured exercises. Access is limited to the CMU network.\n\n\nSafetyRed-teamingFastAPI\n\n\nWebsiteGitHub\n\n\n\nNo matching items\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "resume/index.html",
+    "href": "resume/index.html",
+    "title": "Résumé",
+    "section": "",
+    "text": "Open in new tab"
+  },
+  {
+    "objectID": "resume/index.html#appointments",
+    "href": "resume/index.html#appointments",
+    "title": "Résumé",
+    "section": "Appointments",
+    "text": "Appointments\n\n\n2025 – now\n\n\nFaculty & Post-Doctoral Fellow, Heinz College of Information Systems and Public Policy, Carnegie Mellon University\n\n\n2024 – 2025\n\n\nAI Security Specialist, Software Engineering Institute, Carnegie Mellon University\n\n\n2019 – 2025\n\n\nPhD Student Researcher, School of Computer Science, Carnegie Mellon University"
+  },
+  {
+    "objectID": "resume/index.html#education",
+    "href": "resume/index.html#education",
+    "title": "Résumé",
+    "section": "Education",
+    "text": "Education\n\n\n2025\n\n\nPh.D., Computer Science: Human-computer Interaction, School of Computer Science, Carnegie Mellon University\n\n\n2024\n\n\nM.S., Computer Science: Human-Computer Interaction, School of Computer Science, Carnegie Mellon University\n\n\n\n\n\nBefore switching to AI systems design & evaluation during my PhD, I earned a B.A., Social Thought and Political Economy, University of Massachusetts Amherst. During undergraduate studies, in addition to studying economics and sociology, I completed advanced coursework in Spanish, around 2.5 years of Arabic language studies, and one semester of German. At Georgetown University, I completed an intensive Persian-Farsi immersion program.\n\n\nBefore my PhD, I completed PhD-level coursework in labor economics and econometrics."
+  },
+  {
+    "objectID": "resume/index.html#teaching",
+    "href": "resume/index.html#teaching",
+    "title": "Résumé",
+    "section": "Teaching",
+    "text": "Teaching\n\n\n2026 – now\n\n\nOperationalizing AI (graduate)\n\n\n2026 – now\n\n\nGeenrative AI Lab (graduate)"
+  },
+  {
+    "objectID": "publications/index.html",
+    "href": "publications/index.html",
+    "title": "Publications",
+    "section": "",
+    "text": "For a complete and current list, see my Google Scholar profile. Student co-authors are marked with †.\n\n\n2026\n\n\n\n\nExample: Measuring Agreement Between LLM Judges and Human Raters in Retrieval-Augmented QAConference\n\n\nYour Name, A. Student†, B. Coauthor\n\n\nProceedings of an Example Conference\n\n\nPDFarXivCode\n\n\n\n\nExample: Teaching Production LLM Engineering with Small, Inspectable ModelsWorkshop\n\n\nYour Name\n\n\nExample Workshop on AI Education\n\n\nPDFSlides\n\n\n\n\n2025\n\n\n\n\nExample: Red-Teaming Language Models in the ClassroomPreprint\n\n\nYour Name, C. Coauthor\n\n\nWorking paper · Under review\n\n\narXiv\n\n\n\nNo matching items\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Sara Kingsley",
+    "section": "",
+    "text": "Email\n  \n  \n    \n     Heinz\n  \n  \n    \n     Résumé\n  \n  \n    \n     GitHub\n  \n  \n    \n     Scholar\n  \n  \n    \n     LinkedIn\n  \n  \n    \n     huggingface\n  \n\n  \n  \nI teach and build production AI systems at Carnegie Mellon University’s Heinz College. My graduate courses cover how large language models are served, evaluated, fine-tuned, red-teamed, and assembled into tool-using agents — with an emphasis on small, inspectable models and systems students can run end to end.\nMy work sits at the intersection of applied machine learning engineering and public policy: how to make LLM systems measurable, safe, and useful for the organizations that depend on them.\nOffice Hamburg Hall · Carnegie Mellon University · Pittsburgh, PA"
+  },
+  {
+    "objectID": "index.html#teaching",
+    "href": "index.html#teaching",
+    "title": "Sara Kingsley",
+    "section": "Teaching",
+    "text": "Teaching\n\n95-879 · Spring 2027Operationalizing AIServing, evaluating, fine-tuning, and red-teaming LLM systems — from Colab notebook to deployed service.Course website →\n94-844 · Spring 2027Generative AI LabTool calling, planning, memory, and multi-agent orchestration — and how to evaluate and secure agents that act.Course website →\n\nAll courses →"
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Sara Kingsley",
+    "section": "Research interests",
+    "text": "Research interests\n\nEvaluation of LLM systems: retrieval quality, LLM-as-judge reliability, human agreement\nInterpretability tooling for teaching — activation tracing and training diagnostics\nRed-teaming and safety testing of deployed language models\nSmall and quantized models for cost-effective, privacy-preserving deployment"
+  },
+  {
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "Sara Kingsley",
+    "section": "News",
+    "text": "News\n\n\nNov 2026New faculty website launched. Course sites for Spring 2027 are FORTHCOMING.\n\n\nFall 2026RedTeam AI platform used by students in Heinz College courses."
+  },
+  {
+    "objectID": "blog/posts/2026-11-22-welcome/index.html",
+    "href": "blog/posts/2026-11-22-welcome/index.html",
+    "title": "Welcome",
+    "section": "",
+    "text": "This site collects everything in one place: course websites for students, publications, the software and datasets I release, and occasional notes on teaching production AI engineering."
+  },
+  {
+    "objectID": "blog/posts/2026-11-22-welcome/index.html#what-to-expect-here",
+    "href": "blog/posts/2026-11-22-welcome/index.html#what-to-expect-here",
+    "title": "Welcome",
+    "section": "What to expect here",
+    "text": "What to expect here\nShort write-ups on things that come up in class and in practice — evaluating retrieval systems, getting LLM judges to agree with people, running small models on modest hardware, and what students find when they red-team a model for the first time."
+  },
+  {
+    "objectID": "blog/posts/2026-11-22-welcome/index.html#writing-a-new-post",
+    "href": "blog/posts/2026-11-22-welcome/index.html#writing-a-new-post",
+    "title": "Welcome",
+    "section": "Writing a new post",
+    "text": "Writing a new post\nCreate a folder under blog/posts/ named YYYY-MM-DD-short-slug/ with an index.qmd inside. Copy the header from this post, change the title, description, date, and categories, and push. Posts can include executable Python or R code; results are frozen so the site builds fast on GitHub."
+  },
+  {
+    "objectID": "courses/index.html",
+    "href": "courses/index.html",
+    "title": "Courses",
+    "section": "",
+    "text": "Each course has its own website with the syllabus, weekly schedule, assignments, and tutorials. Course logistics, grades, and submissions live on Canvas; discussion happens in each course’s Chat space."
+  },
+  {
+    "objectID": "courses/index.html#current",
+    "href": "courses/index.html#current",
+    "title": "Courses",
+    "section": "Current",
+    "text": "Current\n\n\n\n\n94-879 · Spring 2027\n\n\nOperationalizing AI\n\n\nServing, evaluating, fine-tuning, and red-teaming LLM systems — from Colab notebook to deployed service.\n\n\nLLMsEvaluationDeployment\n\n\nCourse website →\n\n\n\n94-844 · Spring 2027\n\n\nGenerative AI Lab\n\n\nTool calling, planning, memory, and multi-agent orchestration — and how to evaluate and secure agents that act.\n\n\nAgentsTool useMCPSafety\n\n\nCourse website →\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "courses/index.html#previous-offerings",
+    "href": "courses/index.html#previous-offerings",
+    "title": "Courses",
+    "section": "Previous offerings",
+    "text": "Previous offerings\n\n\n\n\n95-864 · Fall 2026\n\n\nAI Model Development\n\n\nPrevious offering. Archive site forthcoming (expected winter 2027).\n\n\nArchive\n\n\nCourse website →\n\n\n\n95-820 · Fall 2026\n\n\nApplications of NLX and LLM\n\n\nPrevious offering. Archive site forthcoming (expected winter 2027).\n\n\nArchive\n\n\nCourse website →\n\n\n\n94-879 · Fall 2026\n\n\nOperationalizing AI\n\n\nPrevious offering. Archive site forthcoming (expected winter 2027).\n\n\nArchive\n\n\nCourse website →\n\n\n\n94-844 · Fall 2026\n\n\nGenerative AI Lab\n\n\nPrevious offering. Archive site forthcoming (expected winter 2027).\n\n\nArchive\n\n\nCourse website →\n\n\n\n94-844 · Fall 2025\n\n\nGenerative AI Lab\n\n\nPrevious offering. Archive site forthcoming (expected winter 2027).\n\n\nArchive\n\n\nCourse website →\n\n\n\nNo matching items"
+  }
+]
