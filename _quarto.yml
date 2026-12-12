@@ -10,14 +10,14 @@ project:
 website:
   title: "Sara Kingsley"                                   # EDIT
   description: "Faculty, Heinz College of Information Systems and Public Policy, Carnegie Mellon University. Production AI engineering, AI evaluation and LLM agent systems."
-  site-url: "https://YOUR-GITHUB-USERNAME.github.io"   # EDIT
-  repo-url: "https://github.com/YOUR-GITHUB-USERNAME/YOUR-GITHUB-USERNAME.github.io"  # EDIT
+  site-url: "https://sarakingsley.github.io"   # EDIT
+  repo-url: "https://github.com/sarakingsley/sarakingsley.github.io"  # EDIT
   favicon: assets/img/favicon.svg
-  image: assets/img/headshot.svg
+  image: 
   open-graph: true
-  twitter-card: true
+  twitter-card: false
   back-to-top-navigation: true
-  page-navigation: false
+  page-navigation: true
   navbar:
     left:
       - text: Courses
@@ -34,16 +34,16 @@ website:
         href: resume/index.qmd
     right:
       - icon: github
-        href: https://github.com/YOUR-GITHUB-USERNAME      # EDIT
+        href: https://github.com/sarakingsley      # EDIT
         aria-label: GitHub
       - icon: mortarboard
-        href: https://scholar.google.com/                  # EDIT: your Scholar profile
+        href: https://scholar.google.com/citations?user=25t3lnkAAAAJ&hl=en                  # EDIT: your Scholar profile
         aria-label: Google Scholar
       - icon: rss
         href: blog/index.xml
         aria-label: Blog RSS feed
   page-footer:
-    left: "© 2026 Sara Kingsley · Heinz College, Carnegie Mellon University"
+    left: "© 2027 Sara Kingsley · Heinz College, Carnegie Mellon University"
     right: "Built with [Quarto](https://quarto.org)"
 
 format:
