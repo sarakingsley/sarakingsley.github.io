@@ -13,7 +13,7 @@ website:
   site-url: "https://sarakingsley.github.io"   # EDIT
   repo-url: "https://github.com/sarakingsley/sarakingsley.github.io"  # EDIT
   favicon: assets/img/favicon.svg
-  image: 
+  image: assets/img/headshot.svg 
   open-graph: true
   twitter-card: false
   back-to-top-navigation: true
