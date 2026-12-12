@@ -34,15 +34,15 @@ about:
 
 ::: {#hero}
 
-Sara Kingsley is a faculty and AI Safety Researcher in the Heinz College of Information Systems and Public Policy at Carnegie Mellon University. I received a PhD in computer science / human-computer interaction (HCI) from Carnegie Mellon University’s School of Computer Science in August 2025.
+Sara Kingsley is a faculty and AI Safety Researcher in the Heinz College of Information Systems and Public Policy at Carnegie Mellon University. She received a PhD in computer science / human-computer interaction (HCI) from Carnegie Mellon University’s School of Computer Science in August 2025.
 
-In my research, I investigate and develop novel methodologies for identifying and measuring AI Security and Safety vulnerabilities, policy compliance and risks, focusing on national and economic security. My research on AI Security & Safety focuses on AI red teaming; building tools and systems for AI Cyber Threat Intelligence and investigating AI Labor Market Fraud and Scams. Toward these focuses, I am an avid applied AI engineer, and seek to advance LLM and Agentic AI engineering practices through my empirical research.
+In her research, Prof. Kingsley investigates and develops novel methodologies for identifying and measuring AI Security and Safety vulnerabilities, policy compliance and risks, focusing on national and economic security. Her research on AI Security & Safety focuses on AI red teaming; building tools and systems for AI Cyber Threat Intelligence and investigating AI Labor Market Fraud and Scams. Toward these focuses, Prof. Kingsley is an avid applied AI engineer, and seek to advance LLM and Agentic AI engineering practices through my empirical research.
 
-Currently, I teach courses on Applied Generative AI and supervise student research on Agentic AI for AI Security Evaluations. Previously, I have taught courses on data science and user-centered research & evaluation methods. In the future, I hope to teach courses on AI Security and AI Safety Evaluation Methods, LLM and Agentic AI Engineering and AI Labor Markets: Empirical Research and Policy (‘AI Future of Work’).
+Currently, Prof. Kingsley teaches courses on Applied Generative AI and supervise student research on Agentic AI for AI Security Evaluations. Previously, I have taught courses on data science and user-centered research & evaluation methods. In the future, I hope to teach courses on AI Security and AI Safety Evaluation Methods, LLM and Agentic AI Engineering and AI Labor Markets: Empirical Research and Policy (‘AI Future of Work’).
 
-I love teaching LLM, Agentic AI and RAG engineering using Python frameworks like Pytorch, Pydantic, uv, Milvus, faiss, Hydra, OmegaConf, Flask and SQLite3.
+Prof. Kingsley enjoys teaching LLM, Agentic AI and RAG engineering using Python frameworks like Pytorch, Pydantic, uv, Milvus, faiss, Hydra, OmegaConf, Flask and SQLite3.
 
-Please feel free to contact me about research or learning interests.
+Please feel free to contact Prof. Kingsley about research or learning interests.
 
 
 
