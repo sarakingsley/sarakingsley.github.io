@@ -26,10 +26,10 @@ about:
       href: https://scholar.google.com/citations?user=25t3lnkAAAAJ&hl=en
     - icon: linkedin
       text: LinkedIn
-      href: https://www.linkedin.com/
+      href: https://www.linkedin.com/in/sara-kingsley/ 
     - icon: huggingface
       text: huggingface
-      href: https://www.linkedin.com/
+      href: https://huggingface.co/saraki 
 ---
 
 ::: {#hero}
@@ -38,8 +38,7 @@ I teach and build **production AI systems** at Carnegie Mellon University's Hein
 
 My work sits at the intersection of applied machine learning engineering and public policy: how to make LLM systems measurable, safe, and useful for the organizations that depend on them.
 
-[Office]{.eyebrow}<br>
-Carnegie Mellon University · Pittsburgh, PA
+
 
 :::
 
