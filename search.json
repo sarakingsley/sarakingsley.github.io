@@ -116,7 +116,7 @@
     "href": "courses/index.html#current",
     "title": "Courses",
     "section": "Current",
-    "text": "Current\n\n\n\n\n94-879 · Spring 2027\n\n\nOperationalizing AI\n\n\nServing, evaluating, fine-tuning, and red-teaming LLM systems — from Colab notebook to deployed service.\n\n\nLLMsEvaluationDeployment\n\n\nCourse website →\n\n\n\n94-844 · Spring 2027\n\n\nGenerative AI Lab\n\n\nTool calling, planning, memory, and multi-agent orchestration — and how to evaluate and secure agents that act.\n\n\nAgentsTool useMCPSafety\n\n\nCourse website →\n\n\n\nNo matching items"
+    "text": "Current\n\n\n\n\n94-879 · Spring 2027\n\n\nOperationalizing AI\n\n\nDesigning, serving, evaluating, and securing LLM systems — from Python notebook to deployed service.\n\n\nProduction AI SystemsLLMsAI Failure ModesEvaluation MethodsAI SecurityAI EconomicsDeployment\n\n\nCourse website →\n\n\n\n94-844 · Spring 2027\n\n\nGenerative AI Lab\n\n\nTool calling, planning, memory, and multi-agent orchestration — and how to evaluate and secure agents that act.\n\n\nAgentsTool useSafety\n\n\nCourse website →\n\n\n\nNo matching items"
   },
   {
     "objectID": "courses/index.html#previous-offerings",
