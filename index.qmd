@@ -52,8 +52,8 @@ Please feel free to contact Prof. Kingsley about research or learning interests.
 
 ```{=html}
 <div class="card-grid">
-<a class="tile" href="https://sarakingsley.github.io/operationalizingai.github.io/"><div class="eyebrow">95-879 · Spring 2027</div><div class="tile-title">Operationalizing AI</div><p>Serving, evaluating, fine-tuning, and red-teaming LLM systems — from Python notebook to deployed service.</p><div class="tile-cta">Course website →</div></a>
-<a class="tile" href="https://YOUR-GITHUB-USERNAME.github.io/llm-agent-systems/"><div class="eyebrow">94-844 · Spring 2027</div><div class="tile-title">Generative AI Lab</div><p>Tool calling, planning, memory, and multi-agent orchestration — and how to evaluate and secure agents that act.</p><div class="tile-cta">Course website →</div></a>
+<a class="tile" href="https://sarakingsley.github.io/operationalizingai.github.io/"><div class="eyebrow">95-879 · Spring 2027</div><div class="tile-title">Operationalizing AI</div><p>Designing, serving, evaluating, and securing LLM systems — from Python notebook to deployed service.</p><div class="tile-cta">Course website →</div></a>
+<a class="tile" href="https://YOUR-GITHUB-USERNAME.github.io/llm-agent-systems/"><div class="eyebrow">94-844 · Spring 2027</div><div class="tile-title">Generative AI Lab</div><p>Tool calling, planning, memory, and multi-agent orchestration — and how to evaluate and secure agents that are design for policy evaluation resaerch.</p><div class="tile-cta">Course website →</div></a>
 </div>
 ```
 
